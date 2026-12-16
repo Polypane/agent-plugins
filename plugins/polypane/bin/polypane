@@ -1,5 +1,6 @@
 #!/bin/sh
-# Starts Polypane's MCP server from Polypane's default location on macOS and Linux. Windows uses polypane.cmd.
+# Starts Polypane's MCP server from Polypane's default location. On Windows, Claude Code runs the hooks with this script
+# (in Git Bash) and the server with polypane.cmd.
 if [ -x "/Applications/Polypane.app/Contents/MacOS/Polypane" ]; then
   exec "/Applications/Polypane.app/Contents/MacOS/Polypane" "$@" --ozone-platform=headless
 fi
@@ -8,6 +9,9 @@ if [ -x "$HOME/Applications/Polypane.app/Contents/MacOS/Polypane" ]; then
 fi
 if [ -x "/opt/Polypane/polypane" ]; then
   exec "/opt/Polypane/polypane" "$@" --ozone-platform=headless
+fi
+if [ -x "/c/Program Files/Polypane/Polypane.exe" ]; then
+  exec "/c/Program Files/Polypane/Polypane.exe" "$@"
 fi
 echo "Polypane is not installed in its default location: install it from polypane.app, or use Connect an AI tool in Polypane." >&2
 exit 1
