@@ -23,6 +23,12 @@
     "mcp"
   ],
   "mcpServers": "./mcp.claude.json",
+  "hooks": "./hooks.claude.json",
+  "channels": [
+    {
+      "server": "polypane"
+    }
+  ],
   "network": {
     "hosts": []
   }

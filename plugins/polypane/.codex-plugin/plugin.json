@@ -32,6 +32,7 @@
     ],
     "websiteURL": "https://polypane.app",
     "privacyPolicyURL": "https://polypane.app/privacy/",
+    "termsOfServiceURL": "https://polypane.app/legal/",
     "brandColor": "#2B6CB0",
     "composerIcon": "./assets/logo.svg",
     "logo": "./assets/logo.svg",
