@@ -2,7 +2,7 @@
   "name": "polypane",
   "version": "32.0.1",
   "description": "Build, check and fix websites in Polypane, the browser for web developers: every viewport at once, with its accessibility, layout, meta and performance checks. Needs Polypane, which has a free trial.",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Polypane",
     "email": "support@polypane.app"
@@ -11,6 +11,7 @@
   "documentationUrl": "https://polypane.app/docs/automation/",
   "supportUrl": "https://polypane.app/support/",
   "privacyPolicyUrl": "https://polypane.app/privacy/",
+  "termsOfServiceUrl": "https://polypane.app/legal/",
   "repository": "https://github.com/Polypane/agent-plugins",
   "license": "LicenseRef-Proprietary",
   "keywords": [
@@ -28,8 +29,5 @@
     {
       "server": "polypane"
     }
-  ],
-  "network": {
-    "hosts": []
-  }
+  ]
 }
